@@ -103,7 +103,7 @@ struct GroupsTestView final : GPU::GPUView
     bool build()
     {
         auto request = Text::FontRequest {};
-        request.family = "Menlo";
+        request.family = Text::defaultMonospaceFamily();
         request.pointSize = 13.f;
         request.scale = 1.f;
 
