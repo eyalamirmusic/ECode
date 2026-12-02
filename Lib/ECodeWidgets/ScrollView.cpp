@@ -1,6 +1,7 @@
 #include "ScrollView.h"
 
 #include <algorithm>
+#include <cmath>
 
 namespace ecode
 {

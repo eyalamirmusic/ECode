@@ -4,6 +4,8 @@
 
 #include <NanoTest/NanoTest.h>
 
+#include <cmath>
+
 // The splitter, and the cursor plumbing it exists to exercise.
 //
 // The splitter holds a position rather than the panes, so all of this is

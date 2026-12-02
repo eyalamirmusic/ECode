@@ -4,6 +4,8 @@
 #include <ECodeCore/Cursor.h>
 #include <ECodeCore/LineMap.h>
 
+#include <cmath>
+
 // Soft wrap, drawn.
 //
 // LineMapTests already pin which text lands on which row; nothing there can say
@@ -22,9 +24,11 @@ constexpr auto viewWidth = 320.f;
 constexpr auto viewHeight = 200.f;
 
 // One line, far too long for the view, made of short words so word wrapping has
-// somewhere to break it.
-constexpr auto longLine =
-    "one two three four five six seven eight nine ten eleven twelve thirteen";
+// somewhere to break it. Long enough for three rows or more at any platform's
+// stock monospace width: Consolas is narrower than Menlo, and at its width the
+// first thirteen words fit in two.
+constexpr auto longLine = "one two three four five six seven eight nine ten "
+                          "eleven twelve thirteen fourteen fifteen sixteen";
 
 struct WrapTestView final : GPU::GPUView
 {
@@ -37,7 +41,7 @@ struct WrapTestView final : GPU::GPUView
     bool build()
     {
         auto request = Text::FontRequest {};
-        request.family = "Menlo";
+        request.family = Text::defaultMonospaceFamily();
         request.pointSize = 13.f;
         request.scale = 1.f;
 

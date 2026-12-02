@@ -3,6 +3,7 @@
 #include <eacp/Core/Utils/StdPath.h>
 
 #include <algorithm>
+#include <cctype>
 #include <filesystem>
 #include <system_error>
 
