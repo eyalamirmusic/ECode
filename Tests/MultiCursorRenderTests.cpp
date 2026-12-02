@@ -7,6 +7,7 @@
 #include <eacp/Text/Text.h>
 
 #include <algorithm>
+#include <cmath>
 #include <optional>
 
 // More than one cursor, drawn: a real EditorWidget in a real WidgetHost, driven

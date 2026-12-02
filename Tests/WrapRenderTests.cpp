@@ -4,6 +4,8 @@
 #include <ECodeCore/Cursor.h>
 #include <ECodeCore/LineMap.h>
 
+#include <cmath>
+
 // Soft wrap, drawn.
 //
 // LineMapTests already pin which text lands on which row; nothing there can say
