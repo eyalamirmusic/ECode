@@ -26,7 +26,7 @@ endif ()
 list(APPEND CMAKE_MODULE_PATH "${CMAKE_CURRENT_SOURCE_DIR}/CMake")
 
 include(CPM)
-find_package(EACP REQUIRED)
+find_package(eacp REQUIRED)
 
 # Unconditional, and cheap enough to be: the grammars come down as release
 # tarballs rather than git clones, so this is about two seconds and 2.4 MB. It
